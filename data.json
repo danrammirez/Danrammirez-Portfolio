@@ -1,0 +1,69 @@
+{
+  "artist": {
+    "name": "Dan Rammirez",
+    "bio": "Fotógrafo artístico baseado em Portugal, transformando narrativas visuais em metáforas poéticas através da lente.",
+    "profileImage": "https://via.placeholder.com/400x400?text=Dan+Rammirez",
+    "email": "contacto@danrammirez.art",
+    "phone": "+351 XXX XXX XXX",
+    "instagram": "https://instagram.com/danrammirez",
+    "behance": "https://behance.net/danrammirez"
+  },
+  "projects": [
+    {
+      "id": "sonus-effigies",
+      "slug": "sonus-effigies",
+      "title": "Sonus Effigies",
+      "category": "Autoral",
+      "description": "Transformando música em imagem. Uma série que explora a interseção entre som e visão, criando retratos que capturam a essência emocional da música.",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://via.placeholder.com/800x600?text=Sonus+Effigies+1",
+          "title": "Composição I",
+          "description": "Primeira exploração da série"
+        },
+        {
+          "id": 2,
+          "url": "https://via.placeholder.com/800x600?text=Sonus+Effigies+2",
+          "title": "Composição II",
+          "description": "Continuação da narrativa visual"
+        }
+      ]
+    },
+    {
+      "id": "matriarcado",
+      "slug": "matriarcado",
+      "title": "Matriarcado",
+      "category": "Autoral",
+      "description": "Uma celebração da força, resiliência e beleza das mulheres que moldaram histórias.",
+      "images": [
+        {
+          "id": 1,
+          "url": "https://via.placeholder.com/800x600?text=Matriarcado+1",
+          "title": "Retrato I",
+          "description": "Primeira parte da série"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "title": "Sessão de Estúdio",
+      "description": "Sessão fotográfica profissional em estúdio com iluminação controlada e cenários personalizados.",
+      "price": "150€"
+    },
+    {
+      "id": 2,
+      "title": "Retrato Profissional",
+      "description": "Retratos profissionais para portfólio, LinkedIn ou uso comercial.",
+      "price": "120€"
+    },
+    {
+      "id": 3,
+      "title": "Sessão Exteriores",
+      "description": "Fotografia em locais ao ar livre com luz natural.",
+      "price": "180€"
+    }
+  ]
+}
